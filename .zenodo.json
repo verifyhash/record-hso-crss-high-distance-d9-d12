@@ -1,0 +1,30 @@
+{
+  "title": "High-Distance (d_perp in {9, 11}) Quaternary Hermitian Self-Orthogonal Codes Improving Open CRSS Stabilizer Bounds",
+  "upload_type": "software",
+  "description": "Two explicit GF(4)-linear Hermitian self-orthogonal quasi-cyclic codes ([56, 22]_4 with exact Hermitian dual distance 11 and [99, 22]_4 with exact Hermitian dual distance 9) yielding pure CRSS binary stabilizer codes [[56, 12, 11]]_2 and [[99, 55, 9]]_2 that strictly improve both Markus Grassl's live codetables.de bounds and Marin Girard's November 2026 update (arXiv:2611.08744), raising four open entries including lengthening corollaries [[57, 12, >=11]]_2 and [[58, 12, >=11]]_2.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "Hermitian self-orthogonal codes",
+    "quaternary codes",
+    "quasi-cyclic codes",
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "CRSS construction"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-hso-crss-high-distance-d9-d12/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

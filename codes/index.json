@@ -1,0 +1,590 @@
+{
+  "schema_version": "1.0",
+  "field": "GF(4) = F_2[w]/(w^2 + w + 1), encoding 0=0, 1=1, 2=w, 3=w^2",
+  "baseline_sources": [
+    "Markus Grassl, codetables.de QECC tables (accessed 2026-12-13)",
+    "Marin Girard, Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables, arXiv:2611.08744 (November 2026)"
+  ],
+  "codes": [
+    {
+      "id": "hso_56_22_dperp11",
+      "file": "codes/hso_56_22_dperp11.txt",
+      "n": 56,
+      "k_hso": 22,
+      "k_dual": 34,
+      "k_crss": 12,
+      "d_dual": 11,
+      "d_primal_lower_bound": 12,
+      "pure": true,
+      "structure": "2-generator bordered quasi-cyclic (l=5, m0=11, border_rows=0, border_cols=1, twist=1)",
+      "prior_codetables_lb": 10,
+      "prior_codetables_ub": 16,
+      "prior_girard_2026_lb": null,
+      "isolated_diagonals": true,
+      "propagation_corollaries": [
+        {
+          "n": 57,
+          "k": 12,
+          "d_ge": 11,
+          "prior_lb": 10,
+          "prior_ub": 16,
+          "rule": "lengthening (n -> n+1)"
+        },
+        {
+          "n": 58,
+          "k": 12,
+          "d_ge": 11,
+          "prior_lb": 10,
+          "prior_ub": 17,
+          "rule": "lengthening (n -> n+2)"
+        }
+      ],
+      "dual_witness_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          34,
+          3
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          47,
+          2
+        ]
+      ],
+      "algebra": {
+        "n_generators": 2,
+        "m0": 11,
+        "l": 5,
+        "twist": 1,
+        "border_rows": 0,
+        "border_cols": 1,
+        "generator_polys_int": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              3,
+              1,
+              2,
+              2,
+              3,
+              0,
+              2,
+              2
+            ],
+            [
+              3,
+              2,
+              1,
+              2,
+              3,
+              3,
+              2,
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              3,
+              3,
+              3,
+              0,
+              1,
+              1,
+              2,
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              3,
+              3,
+              3,
+              2,
+              2,
+              2,
+              0,
+              3,
+              1
+            ],
+            [
+              2,
+              1,
+              3,
+              0,
+              3,
+              1,
+              1,
+              1,
+              3,
+              3,
+              3
+            ],
+            [
+              1,
+              2,
+              0,
+              1,
+              0,
+              1,
+              2,
+              3,
+              2,
+              3,
+              3
+            ]
+          ]
+        ],
+        "generator_polys_str": [
+          [
+            "1",
+            "0",
+            "1 + w*x + x^2 + w^2*x^3 + x^4 + w*x^5 + w*x^6 + w^2*x^7 + w*x^9 + w*x^10",
+            "w^2 + w*x + x^2 + w*x^3 + w^2*x^4 + w^2*x^5 + w*x^6 + w*x^7 + x^8 + x^10",
+            "w + w^2*x^2 + w^2*x^3 + w^2*x^4 + x^6 + x^7 + w*x^8 + w^2*x^9"
+          ],
+          [
+            "0",
+            "1",
+            "w + w^2*x^2 + w^2*x^3 + w^2*x^4 + w*x^5 + w*x^6 + w*x^7 + w^2*x^9 + x^10",
+            "w + x + w^2*x^2 + w^2*x^4 + x^5 + x^6 + x^7 + w^2*x^8 + w^2*x^9 + w^2*x^10",
+            "1 + w*x + x^3 + x^5 + w*x^6 + w^2*x^7 + w*x^8 + w^2*x^9 + w^2*x^10"
+          ]
+        ],
+        "border_row_specs": [],
+        "border_col_specs": [
+          {
+            "col_index": 55,
+            "gen_block_scalars": [
+              1,
+              1
+            ],
+            "border_row_scalars": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "hso_99_22_dperp9",
+      "file": "codes/hso_99_22_dperp9.txt",
+      "n": 99,
+      "k_hso": 22,
+      "k_dual": 77,
+      "k_crss": 55,
+      "d_dual": 9,
+      "d_primal_lower_bound": 10,
+      "pure": true,
+      "structure": "2-generator quasi-cyclic (l=9, m0=11, border_rows=0, border_cols=0, twist=1)",
+      "prior_codetables_lb": 8,
+      "prior_codetables_ub": 14,
+      "prior_girard_2026_lb": null,
+      "isolated_diagonals": false,
+      "propagation_corollaries": [],
+      "dual_witness_support": [
+        [
+          12,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          51,
+          2
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          98,
+          2
+        ]
+      ],
+      "algebra": {
+        "n_generators": 2,
+        "m0": 11,
+        "l": 9,
+        "twist": 1,
+        "border_rows": 0,
+        "border_cols": 0,
+        "generator_polys_int": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              2,
+              3,
+              2,
+              0,
+              3,
+              2,
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              3,
+              0,
+              1,
+              2,
+              1,
+              3,
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              1,
+              3,
+              0,
+              1,
+              3,
+              2,
+              1,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              0,
+              3,
+              0,
+              2,
+              3,
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              1,
+              2,
+              1,
+              0,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              0,
+              3,
+              0,
+              2,
+              2,
+              2,
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              1,
+              2,
+              3,
+              1,
+              2,
+              0,
+              3,
+              1,
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              1,
+              2,
+              2,
+              1,
+              0,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              0,
+              2,
+              2,
+              0,
+              0,
+              3,
+              2,
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              3,
+              0,
+              2,
+              0,
+              1,
+              2,
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2,
+              0,
+              0,
+              0,
+              3,
+              2,
+              3,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              2,
+              1,
+              1,
+              0,
+              3,
+              2,
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              3,
+              0,
+              1,
+              0,
+              1,
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              2,
+              2,
+              0,
+              3,
+              3,
+              1,
+              3,
+              2,
+              3
+            ]
+          ]
+        ],
+        "generator_polys_str": [
+          [
+            "1",
+            "0",
+            "w^2 + w^2*x + w*x^2 + w^2*x^3 + w*x^4 + w^2*x^6 + w*x^7 + w*x^8 + w^2*x^9 + x^10",
+            "w^2 + w^2*x + x^3 + w*x^4 + x^5 + w^2*x^6 + w^2*x^7 + x^9",
+            "w^2 + x + w^2*x^2 + x^4 + w^2*x^5 + w*x^6 + x^7 + w*x^8 + x^9 + w*x^10",
+            "1 + x + w^2*x^3 + w*x^5 + w^2*x^6 + x^8 + w^2*x^9",
+            "w^2*x^3 + x^4 + w*x^5 + x^6 + w*x^8 + w^2*x^9 + w*x^10",
+            "w^2 + w^2*x + w^2*x^3 + w*x^5 + w*x^6 + w*x^7 + x^8 + w^2*x^10",
+            "w^2 + x + w*x^2 + w^2*x^3 + x^4 + w*x^5 + w^2*x^7 + x^8 + w*x^9"
+          ],
+          [
+            "0",
+            "1",
+            "w^2 + x^2 + x^3 + w*x^4 + w*x^5 + x^6 + w^2*x^8 + w^2*x^9 + w^2*x^10",
+            "w^2 + w*x^2 + w*x^3 + w^2*x^6 + w*x^7 + w*x^9 + w*x^10",
+            "1 + w*x + w^2*x^2 + w*x^4 + x^6 + w*x^7 + w*x^8 + w*x^9 + x^10",
+            "1 + w*x + w*x^2 + w^2*x^6 + w*x^7 + w^2*x^8 + x^10",
+            "1 + w^2*x + w*x^2 + x^3 + x^4 + w^2*x^6 + w*x^7 + x^8 + w*x^9 + w*x^10",
+            "1 + x + w^2*x^2 + x^4 + x^6 + x^7 + w*x^8",
+            "1 + w*x + w*x^2 + w*x^3 + w^2*x^5 + w^2*x^6 + x^7 + w^2*x^8 + w*x^9 + w^2*x^10"
+          ]
+        ],
+        "border_row_specs": [],
+        "border_col_specs": []
+      }
+    }
+  ]
+}

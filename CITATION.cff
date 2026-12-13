@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "High-Distance (d_perp in {9, 11}) Quaternary Hermitian Self-Orthogonal Codes Improving Open CRSS Stabilizer Bounds"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-hso-crss-high-distance-d9-d12"
+doi: "10.5281/zenodo.25148829"
